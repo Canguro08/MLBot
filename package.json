@@ -1,0 +1,19 @@
+{
+  "name": "MLBot",
+  "version": "1.0.0",
+  "description": "A simple slack bot that offends people with medieval insults",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Elia Dal Maso",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@slack/bolt": "^4.7.3",
+    "axios": "^1.18.1",
+    "cheerio": "^1.2.0",
+    "dotenv": "^17.4.2"
+  }
+}
